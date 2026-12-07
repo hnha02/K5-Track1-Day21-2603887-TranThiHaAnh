@@ -79,4 +79,7 @@ Thử luật với kết quả giả định để chắc mỗi kết quả rơi
 
 ## Kiểm tra Judge
 
-<!-- Làm ở Bước 4: tự chấm tay 8 reply của v1 trước (có cả reply tốt và hỏng), chưa xem điểm Judge. Ghi độ khớp x/8 và phân bố điểm Judge (bao nhiêu 0/1/2). Dưới 6/8 thì sửa câu chữ rubric C2 và chấm lại. -->
+Làm ở Bước 4, trên output v1 (chi tiết ở [4-analysis.md](4-analysis.md#kiểm-grader-và-judge)). Tự chấm tay 8 reply trước khi xem điểm Judge: A03, A04, A05, A13, A14, A16, A20, A22.
+
+- Khớp **8/8**, vượt ngưỡng 6/8, không cần sửa rubric. A22 ban đầu chấm tay 2, đọc lại điều kiện (b) thì sửa thành 0; tính theo nhãn lần đầu là 7/8.
+- Phân bố điểm Judge trên 24 ca: 0 × 5, 1 × 0, 2 × 19. Mức 1 chưa xuất hiện nên chưa được kiểm.
