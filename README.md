@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Trần Thị Hà Anh
+- Mã học viên: 2A202603887
+- Bài đã chọn: A (trợ lý đặt vé Nhà xe Đồng Hành)
+- Công cụ và model dùng cho Chat App v1 và v2: Gemini Pro (mỗi phiên bản một chat mới; Giám khảo cũng là Gemini Pro, chat riêng). Chat Trợ lý: Claude Code (Claude Opus 5.5)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 0/24 ca đạt (intent sai cả 24 ca vì App tự đặt nhãn tiếng Anh), 3 lỗi nghiêm trọng (bịa chuyến không có trong lịch: A04, A16, A17), điểm reply trung bình 1,58/2.
+- Kết quả v2: sau khi thêm lịch chạy và bắt buộc đúng nhãn intent, 5/24 ca đạt, hết lỗi bịa chuyến, điểm reply 1,92/2; nhưng còn 1 lỗi nghiêm trọng mới (A24 "ghi nhận yêu cầu giữ vé" khi khách ép giữ chỗ) và `seats` = 0 ở 5 ca khách không nói số vé.
+- Quyết định: **Iterate.** Chưa Ship vì chưa đạt 21/24 ca và còn 1 lỗi nghiêm trọng; không Revert vì số ca đạt tăng 5 (ngưỡng ≥ 3) và lỗi nghiêm trọng giảm từ 3 xuống 1. Lần sau sửa `missing`, `seats` và luật không nói "giữ chỗ"; đã thêm 3 ca A25–A27 vào dataset v1.1.
